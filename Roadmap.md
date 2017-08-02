@@ -7,6 +7,7 @@ The keyword of version 2.1 is **Useless Update**.
 - Wz View: Support wz-full-path navigation/url scheme navigation, make it easier to report bugs.
 - Gif Encoder: Support clip and scale.
 - Gif Encoder: Multi-thread optimization, for tracking the progress.
+- Wz Loading: Allow loading wz with a matching `.patch` file for preview.
 
 ### Avatar
 - Effect layers support, so we can simulate chairs and skills.
